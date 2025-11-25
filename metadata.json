@@ -1,0 +1,8 @@
+{
+  "name": "LoveLog",
+  "description": "An aesthetic iOS-style couple's journal app with love counter, voice dictation, and AI enhancements.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
